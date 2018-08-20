@@ -1,3 +1,3 @@
-Welcome to the nodel-recipes wiki!
+![Nodel Recipe Logo](http://nodel.io/media/1045/nodel-recipes.png)
+## Sections ##
 
-* [Digital View - DRR2T - IR and RS232 Control codes](DRR2T_IR_and_RS232_Control_Codes - 2012.pdf)
