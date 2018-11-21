@@ -1,5 +1,5 @@
 ![Nodel Recipe Logo](http://nodel.io/media/1045/nodel-recipes.png)
-## A complete example, with [Forest Secrets](https://museumsvictoria.com.au/melbournemuseum/whats-on/forest-secrets/).
+## An example gallery, with [Forest Secrets](https://museumsvictoria.com.au/melbournemuseum/whats-on/forest-secrets/).
 
 Coming soon :tm:
 
